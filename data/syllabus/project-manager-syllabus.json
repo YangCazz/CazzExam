@@ -1,0 +1,222 @@
+{
+  "exam": "信息系统项目管理师",
+  "version": "2022 年审定",
+  "knowledge": [
+    {
+      "code": "1",
+      "parent_code": null,
+      "name": "信息系统基础",
+      "description": "辨析项目交付的业务背景、技术依赖与合规要求。"
+    },
+    {
+      "code": "1.1",
+      "parent_code": "1",
+      "name": "信息化与数字化",
+      "description": "对照业务流程、治理责任与数字化价值。"
+    },
+    {
+      "code": "1.2",
+      "parent_code": "1",
+      "name": "信息技术与安全",
+      "description": "理解云服务、数据治理、连续性及安全控制。"
+    },
+    {
+      "code": "1.3",
+      "parent_code": "1",
+      "name": "信息系统规划、工程与运维",
+      "description": "覆盖规划、需求、开发、验收、移交和运维。"
+    },
+    {
+      "code": "2",
+      "parent_code": null,
+      "name": "项目治理及立项",
+      "description": "从组织目标、可行性和职责划分判断项目为何启动。"
+    },
+    {
+      "code": "2.1",
+      "parent_code": "2",
+      "name": "可行性研究",
+      "description": "比较技术、经济、运行条件、约束和风险。"
+    },
+    {
+      "code": "2.2",
+      "parent_code": "2",
+      "name": "项目选择与收益",
+      "description": "用明确的收益指标、负责人和测量窗口跟踪价值。"
+    },
+    {
+      "code": "2.3",
+      "parent_code": "2",
+      "name": "项目运行与组织治理",
+      "description": "区分发起人、项目经理、项目管理办公室和治理机构的责任。"
+    },
+    {
+      "code": "2.4",
+      "parent_code": "2",
+      "name": "预测型、敏捷与混合交付",
+      "description": "按需求变化、依赖和监管约束选择交付方式。"
+    },
+    {
+      "code": "3",
+      "parent_code": null,
+      "name": "项目管理过程",
+      "description": "用计划、执行和监控过程处理跨领域约束。"
+    },
+    {
+      "code": "3.1",
+      "parent_code": "3",
+      "name": "整合与变更控制",
+      "description": "编制章程、管理计划、记录变更并同步受影响基准。"
+    },
+    {
+      "code": "3.2",
+      "parent_code": "3",
+      "name": "范围管理",
+      "description": "确认需求、建立 WBS、控制范围并落实正式验收。"
+    },
+    {
+      "code": "3.3",
+      "parent_code": "3",
+      "name": "进度管理",
+      "description": "用网络图识别关键路径，分析总时差和压缩工期的代价。"
+    },
+    {
+      "code": "3.4",
+      "parent_code": "3",
+      "name": "成本管理",
+      "description": "估算与预算，结合挣值和成本预测制定纠偏。"
+    },
+    {
+      "code": "3.5",
+      "parent_code": "3",
+      "name": "质量管理",
+      "description": "区分规划质量、管理质量与控制质量，并使用验收证据。"
+    },
+    {
+      "code": "3.6",
+      "parent_code": "3",
+      "name": "资源管理",
+      "description": "分配角色，处理跨团队冲突，管理能力与资源日历。"
+    },
+    {
+      "code": "3.7",
+      "parent_code": "3",
+      "name": "沟通管理",
+      "description": "确定利益相关方的信息需求、反馈机制与升级渠道。"
+    },
+    {
+      "code": "3.8",
+      "parent_code": "3",
+      "name": "风险管理",
+      "description": "识别不确定性，评估概率与影响，定义应对和触发条件。"
+    },
+    {
+      "code": "3.9",
+      "parent_code": "3",
+      "name": "采购管理",
+      "description": "在范围、风险和激励边界下选择合同，管理采购变更。"
+    },
+    {
+      "code": "3.10",
+      "parent_code": "3",
+      "name": "干系人管理",
+      "description": "分析影响和参与状态，设计参与方式并核对反馈。"
+    },
+    {
+      "code": "4",
+      "parent_code": null,
+      "name": "绩效域与高级项目管理",
+      "description": "从可观测结果判断项目表现，说明组织级协作方式。"
+    },
+    {
+      "code": "4.1",
+      "parent_code": "4",
+      "name": "干系人与团队",
+      "description": "用角色、责任、参与度和团队运行机制管理协作。"
+    },
+    {
+      "code": "4.2",
+      "parent_code": "4",
+      "name": "开发方法、生命周期与规划",
+      "description": "在项目约束下设定交付节奏、控制边界与滚动计划。"
+    },
+    {
+      "code": "4.3",
+      "parent_code": "4",
+      "name": "项目工作与交付",
+      "description": "管理接口、依赖、设计交付和验收。"
+    },
+    {
+      "code": "4.4",
+      "parent_code": "4",
+      "name": "度量与不确定性",
+      "description": "选取可验证指标并解释不同风险下的适应性动作。"
+    },
+    {
+      "code": "4.5",
+      "parent_code": "4",
+      "name": "项目集、项目组合与组织级管理",
+      "description": "区分项目交付、项目集收益、项目组合的组织目标。"
+    },
+    {
+      "code": "4.6",
+      "parent_code": "4",
+      "name": "配置管理",
+      "description": "识别配置项、建立基线、记录版本和审计状态。"
+    },
+    {
+      "code": "5",
+      "parent_code": null,
+      "name": "案例分析与计算",
+      "description": "按材料给出计算过程、判断依据和改进措施。"
+    },
+    {
+      "code": "5.1",
+      "parent_code": "5",
+      "name": "网络计划和工期压缩",
+      "description": "顺推、逆推、关键路径、浮动时间与赶工决策。"
+    },
+    {
+      "code": "5.2",
+      "parent_code": "5",
+      "name": "挣值分析与预测",
+      "description": "使用 PV、EV、AC、BAC 说明偏差、效率和完工预测。"
+    },
+    {
+      "code": "5.3",
+      "parent_code": "5",
+      "name": "过程诊断和整改",
+      "description": "从题干定位证据，明确责任、改进动作和验收指标。"
+    },
+    {
+      "code": "5.4",
+      "parent_code": "5",
+      "name": "风险量化和决策",
+      "description": "用期望货币值、风险敞口和触发条件比较方案。"
+    },
+    {
+      "code": "6",
+      "parent_code": null,
+      "name": "论文写作",
+      "description": "围绕一个真实项目说明职责、约束、行动、结果和反思。"
+    },
+    {
+      "code": "6.1",
+      "parent_code": "6",
+      "name": "项目背景与角色",
+      "description": "清楚交代交付物、约束和本人承担的职责。"
+    },
+    {
+      "code": "6.2",
+      "parent_code": "6",
+      "name": "过程、绩效域与工程证据",
+      "description": "用具体管理动作及可复核记录支撑论点。"
+    },
+    {
+      "code": "6.3",
+      "parent_code": "6",
+      "name": "结果、偏差和改进",
+      "description": "说明指标口径、实际偏差、原因和下一步改进。"
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "sessions": [
+    {
+      "id": "2023-h1",
+      "date": null,
+      "status": "not_held",
+      "batch": null,
+      "schedule_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3476/site/attach/0/71af4c99a7a54f09ac3bb0b2363fd200.pdf",
+      "format_note": "安排中无系统架构设计师资格，未举行考试。",
+      "papers": []
+    },
+    {
+      "id": "2023-h2",
+      "date": "2023-11-04",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202310/t20231019_31704671.html",
+      "format_note": "综合单考150分钟，案例与论文连考210分钟（案例60–90分钟）。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；可见A65、B75两套各自编号的回忆，不能拼接，A/B非官方批次；另有题库入口列综合75，全文未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2023下综合回忆A65、B75各自编号的整理版；不能拼接，A/B非官方批次，不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://m.hqwx.com/tiku/zhenti/338793/",
+              "label": "环球在线卷入口",
+              "access": "index",
+              "independence": "unknown",
+              "note": "页面列综合75，全文未核；仅登记入口，权利状态未明。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；可见五道大题结构，原图与小问待核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2023下案例五道大题结构的整理版；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5126195.html",
+              "label": "希赛下午考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "部分回忆以图片刊载，图表与小问逐项待证；中文页面可读，仅登记链接。"
+            },
+            {
+              "url": "https://docs.cheko.cc/data/arch/202311.html",
+              "label": "芝士架构考试复盘",
+              "access": "public",
+              "independence": "independent",
+              "note": "复盘提到大数据为第一题。可作必答题主题线索，题面、分值和原图仍待核。"
+            },
+            {
+              "url": "https://github.com/thinkmoon/ruankao-architect-agent/blob/41b897e0a71724c24508e0a297ce5985129c0f1a/cases/research/%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E9%A2%98%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AE%A1%E8%AE%A1-2026-09-28.md",
+              "label": "Thinkmoon 案例完整度审计",
+              "access": "public",
+              "independence": "derived",
+              "note": "该审计版本案例一效用树原图不可核，案例三与 2015 年下半年来源交叉，不能据此定为当期题。第一必答题主题另参考考生复盘。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四个论题的回忆整理，题面与评分要求未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2023下论文四个论题的整理版；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5126195.html",
+              "label": "希赛下午考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "同一下午考情帖，部分论文回忆以图片刊载；中文页面可读，权利状态未明。"
+            },
+            {
+              "url": "https://rk.51cto.com/download?cate=6",
+              "label": "51CTO 资料目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "目录列2023下论文PDF，不是全文授权；未下载，权利状态未明。"
+            },
+            {
+              "url": "https://jishuzhan.net/article/1720827838380118018",
+              "label": "技术栈考生现场回忆",
+              "access": "public",
+              "independence": "independent",
+              "note": "作者记录考试过程和论题。文内考试日期与公告有差异，题序有不同说法，第 4 题题名不完整。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2024-h1",
+      "date": "2024-05-25",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202405/t20240517_33305280.html",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；整理稿标75，另有分段考点与第一段回忆；均非完整原卷。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024上综合整理稿，标75个答题位；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5307447.html",
+              "label": "希赛综合",
+              "access": "index",
+              "independence": "unknown",
+              "note": "分段附部分考点；索引页未给全文，权利状态未明。"
+            },
+            {
+              "url": "https://www.hqwx.com/web_news/html/2024-5/17169690713704.html",
+              "label": "环球综合第1段",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "非官方第一段，仅开头回忆；中文页面可读，权利状态未明。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；整理见五大题，案例2有A/B1/B2变体，版本待核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024上案例五大题整理版，案例2有A/B1/B2变体；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5307450.html",
+              "label": "希赛案例",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "公开部分主题，版本和原图待核；仅登记链接，权利状态未明。"
+            },
+            {
+              "url": "https://github.com/thinkmoon/ruankao-architect-agent/blob/41b897e0a71724c24508e0a297ce5985129c0f1a/cases/research/%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E9%A2%98%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AE%A1%E8%AE%A1-2026-09-28.md",
+              "label": "Thinkmoon 案例完整度审计",
+              "access": "public",
+              "independence": "derived",
+              "note": "该审计记录两版案例一效用树。案例四的 SOME/IP、DDS 六空考试图未取得。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四个回忆论题与资料入口，题面全文未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024上论文四个回忆论题；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5307453.html",
+              "label": "希赛论文",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "回忆帖与PDF入口；未核 PDF 全文与授权。"
+            },
+            {
+              "url": "https://m.hqwx.com/ziliao/xtjgsjs/1118070.html",
+              "label": "环球资料",
+              "access": "index",
+              "independence": "unknown",
+              "note": "三科资料入口，未核正文与权利状态。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2024-h2",
+      "date": "2024-11-10",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://www.sstrc.com/ewebeditor/uploadfile/20241017/2024101712271045800.pdf",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；整理稿标75，另有分段回忆和考试当天讨论；未构成完整答案。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024下综合整理稿，标75个答题位；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5353371.html",
+              "label": "希赛综合分段",
+              "access": "index",
+              "independence": "unknown",
+              "note": "回忆分段，非完整正文；仅登记链接，权利状态未明。"
+            },
+            {
+              "url": "https://linux.do/t/topic/255765",
+              "label": "Linux Do 考试当天讨论",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "读者回忆要点，不能确认全卷答案；中文页面可读，权利状态未明。"
+            },
+            {
+              "url": "https://github.com/AndyNull/ruankao-architect-practice/blob/main/data/bank.json",
+              "label": "AndyNull 结构化对照库",
+              "access": "public",
+              "independence": "derived",
+              "note": "按规范化文本比对，6 条题干匹配，四项均匹配的记录为 0 条。该库转引鸿鸽等来源，无法独立佐证。题文授权待核实，仅作对照。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；整理见五道，第一题有A/B表格变体，原图未全核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024下案例五道整理，第一题有A/B表格变体；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5437194.html",
+              "label": "希赛案例",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "历年案例回放节选，未验证全部大题原图；权利状态未明。"
+            },
+            {
+              "url": "https://github.com/thinkmoon/ruankao-architect-agent/blob/41b897e0a71724c24508e0a297ce5985129c0f1a/cases/research/%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E9%A2%98%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AE%A1%E8%AE%A1-2026-09-28.md",
+              "label": "Thinkmoon 案例完整度审计",
+              "access": "public",
+              "independence": "derived",
+              "note": "该审计记录案例一的质量属性表缺失。案例四的两份 Web 架构重构图相互冲突。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四个回忆论题与卷次目录，原稿授权未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2024下论文四个回忆论题；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.youlu.com/rkgj/article/CA20241119010000000095",
+              "label": "优路论文",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "第三方回忆，网页仅用于定位；中文页面可读，权利状态未明。"
+            },
+            {
+              "url": "https://www.lianti.cn/banks/professional-qualification/software-exam/senior-system-architect/ch06",
+              "label": "链题历年论文",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按考期卷次列题数，原稿/授权未核。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-h1",
+      "date": "2025-05-24",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjbkxz/202505/t20250516_33673698.html",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；整理稿标75，但题序、选项顺序、答案字母有差异；希赛四段与第一段同源，不能互证。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025上综合整理稿，标75；题序、选项顺序、答案字母存在不同，不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5392977.html",
+              "label": "希赛综合",
+              "access": "index",
+              "independence": "unknown",
+              "note": "四段网友回忆；与第一段同源，只算一条源系，未证独立。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5392924.html",
+              "label": "希赛综合第一段",
+              "access": "public",
+              "independence": "unknown",
+              "note": "公开第一段回忆，与希赛索引同源；只算一条源系，鸿鸽引用希赛亦不能互证。"
+            },
+            {
+              "url": "https://github.com/AndyNull/ruankao-architect-practice/blob/main/data/bank.json",
+              "label": "AndyNull 结构化对照库",
+              "access": "public",
+              "independence": "derived",
+              "note": "按规范化文本比对，24 条题干匹配，其中 17 条的四项选项和参考答案均一致。该库转引鸿鸽等来源，无法独立佐证。题文授权待核实，仅作对照。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；可见五题结构，原图及参考答案待逐项核查。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025上案例五题结构的整理版；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5385437.html",
+              "label": "希赛案例回忆",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "公告兼回忆材料，原图及参考答案待逐项核查；中文可读，权利未明。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四个回忆论题及部分要求，题面全文未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025上论文四个回忆论题；不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5392010.html",
+              "label": "希赛论文",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "网友回忆题目与部分要求；仅登记链接，权利状态未明。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-h2",
+      "date": "2025-11-08",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://rsj.sjz.gov.cn/columns/eeaf97d2-6159-4dc5-b730-c72e5861424c/202510/15/ed794698-ad64-4745-92ab-8cb79e9a3913.html",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "attribution_status": "disputed",
+          "finding": "旧库标称本期的 75 条候选来自 RKPass 1046 的整理链。部分题与 2009、2023、2024 的公开资料重现，与希赛近时回忆仅局部对应，不能认定为本期同一套试卷。75 条继续供本机溯源，其中 5 条英语选项缺共用题干。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025下综合清洗版、补充版各75和原始整理71；年份归属存在冲突，不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.hqwx.com/web_news/html/2025-11/17623988038055.html",
+              "label": "环球汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "三科资料入口，综合题及答案为下载条目；未核正文与授权。"
+            },
+            {
+              "url": "https://www.lianti.cn/banks/professional-qualification/software-exam/senior-system-architect/ch05",
+              "label": "链题综合",
+              "access": "index",
+              "independence": "unknown",
+              "note": "宣称2025年11月75道，仅个别答案公开；未解决年份冲突。"
+            },
+            {
+              "url": "https://github.com/AndyNull/ruankao-architect-practice/blob/main/data/bank.json",
+              "label": "AndyNull 结构化对照库",
+              "access": "public",
+              "independence": "derived",
+              "note": "第 1–70 位来自 Wuji，与旧库同源，第 71–75 位改引鸿鸽，和旧库英语组选项不同。题文权利另核，仅作对照。"
+            },
+            {
+              "url": "https://github.com/PeterGuy326/senior-software-architect-review/blob/97514ee5d72c6b9a80757745452bb5da0080b5a8/past-papers/comprehensive-by-year/2025%E4%B8%8B.md",
+              "label": "PeterGuy326 首次整理提交",
+              "access": "public",
+              "independence": "derived",
+              "note": "2026 年 8 月首次整理。明确转引 Wuji，原始附件与其文件内容一致。75 条仅留本机溯源。"
+            },
+            {
+              "url": "https://github.com/wujiaming88/awesome-ruankao/blob/a6ca49691000158d8fa482197151ab55a1769264/%E7%9C%9F%E9%A2%98/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/2025%E5%B9%B4%E4%B8%8B%E5%8D%8A%E5%B9%B4/%E7%BB%BC%E5%90%88%E7%9F%A5%E8%AF%86.md",
+              "label": "Wuji 最早可追溯的整理",
+              "access": "public",
+              "independence": "derived",
+              "note": "2026 年 4 月首次收录，标明源为 RKPass 1046。外部项目许可只覆盖其有权许可的原创部分，题文权利另核。"
+            },
+            {
+              "url": "https://www.rkpass.cn/tk_timu/4_1046_19_xuanze.html",
+              "label": "RKPass 第19题公开预览",
+              "access": "preview",
+              "independence": "derived",
+              "note": "Wuji 标明的源头。题内保留编号 60，内容在 2009 年公开版本已出现。此站多个考期标签不构成独立佐证。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/zhenti/jiagou/jiagou2009zonghe.pdf?fcode=h58_e1178",
+              "label": "希赛 2009 年历史对照",
+              "access": "public",
+              "independence": "independent",
+              "note": "第 60 题的 VisualComponent 场景和选项已出现在 2009 年卷。只证明较早出现，不能断定后续场次是否重用。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5433275.html",
+              "label": "希赛 2025 年 11 月 11 日回忆",
+              "access": "public",
+              "independence": "unknown",
+              "note": "公开前 10 位的 5 组题和 11–31 部分答案。加密权衡有局部相符线索，英语等主要题组无法和旧库逐项对应。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；原始1题与补充4题合并为5，核验责任保留。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025下案例原始1题与补充4题合并为5的整理版；核验责任保留，不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5422425.html",
+              "label": "希赛案例",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "考后回忆，非完整原卷；中文可读，权利状态未明。"
+            },
+            {
+              "url": "https://rk.51cto.com/t/n/previous-exam/detail/19355.html",
+              "label": "51CTO 在线题库入口",
+              "access": "index",
+              "independence": "unknown",
+              "note": "在线回忆题库入口，未证图片和评分完整；仅登记链接。"
+            },
+            {
+              "url": "https://docs.cheko.cc/data/arch/202511.html",
+              "label": "芝士架构问卷与考后复盘",
+              "access": "public",
+              "independence": "independent",
+              "note": "以 229 份会员问卷和考后交流为基础，提到 Redis 选做题及小问承接。可核考点，未提供完整题面。"
+            },
+            {
+              "url": "https://github.com/thinkmoon/ruankao-architect-agent/blob/41b897e0a71724c24508e0a297ce5985129c0f1a/cases/research/%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E9%A2%98%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AE%A1%E8%AE%A1-2026-09-28.md",
+              "label": "Thinkmoon 案例完整度审计",
+              "access": "public",
+              "independence": "derived",
+              "note": "该审计记录案例五 Petri 网第 3 小问的完整图、空号和指令缺失。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四道回忆题，提纲为整理者附加，题面未核。",
+          "sources": [
+            {
+              "url": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/main/catalog/exams.json",
+              "label": "鸿鸽 GitHub 来源目录",
+              "access": "index",
+              "independence": "derived",
+              "note": "可索引2025下论文四道整理；提纲为整理者附加，不代表官方原卷或授权。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5422426.html",
+              "label": "希赛论文",
+              "access": "public",
+              "independence": "unknown",
+              "note": "公开四个回忆论题；非完整授权原卷。"
+            },
+            {
+              "url": "https://oss-hqwx-video.hqwx.com/2025%E5%B9%B411%E6%9C%888%E6%97%A5%E8%BD%AF%E8%80%83%E9%AB%98%E7%BA%A7%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88%E8%80%83%E8%AF%95%E8%AE%BA%E6%96%87%E7%9C%9F%E9%A2%98_9f4988851fc075d01147d499fae2718ea4a981ac.pdf",
+              "label": "环球论文PDF",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "注明学员专用、请勿外泄；独立性及转载均未确认。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-h1",
+      "date": "2026-05-23",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202605/t20260515_33978082.html",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；希赛约70个回忆作答位，71–75未核准；环球目录只见考点关键词，Wujiaming88 53条回忆。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5513953.html",
+              "label": "希赛综合",
+              "access": "index",
+              "independence": "unknown",
+              "note": "分段约70个回忆作答位置，71–75未核准；索引页，权利未明。"
+            },
+            {
+              "url": "https://www.hqwx.com/ziliao/xtjgsjs/1402938.html",
+              "label": "环球目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "历史核验只见75个考点关键词和参考答案，外部访问不稳定；不能算75道题干与选项齐全。"
+            },
+            {
+              "url": "https://github.com/wujiaming88/awesome-ruankao#-历年真题",
+              "label": "Wujiaming88 真题索引",
+              "access": "index",
+              "independence": "unknown",
+              "note": "53条回忆；CC BY-SA 仅覆盖自主解释和学习指南，未证独立。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；希赛5个公开分篇，原图与小问分值有缺口或冲突。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5513955.html",
+              "label": "希赛案例",
+              "access": "index",
+              "independence": "unknown",
+              "note": "5个公开分篇，原图与小问分值存在缺口或冲突；索引页，权利未明。"
+            },
+            {
+              "url": "https://m.hqwx.com/news/2026-5/17796109959887.html",
+              "label": "环球三科考后资料",
+              "access": "index",
+              "independence": "unknown",
+              "note": "下载目录，未核完整图表；仅登记链接。"
+            },
+            {
+              "url": "https://github.com/thinkmoon/ruankao-architect-agent/blob/41b897e0a71724c24508e0a297ce5985129c0f1a/cases/research/%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E9%A2%98%E5%AE%8C%E6%95%B4%E5%BA%A6%E5%AE%A1%E8%AE%A1-2026-09-28.md",
+              "label": "Thinkmoon 案例完整度审计",
+              "access": "public",
+              "independence": "derived",
+              "note": "记录智慧养老、自适应学习、智能安防共 3 道案例的小问缺口，入侵检测部分题表缺失，回忆题序和必答题记录冲突。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为4个论题（四选一）；可见四个回忆论题及考生现场复盘，题面全文与评分未认证。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5513958.html",
+              "label": "希赛论文",
+              "access": "public",
+              "independence": "unknown",
+              "note": "公开四个回忆论题；权利状态未明。"
+            },
+            {
+              "url": "https://jishuzhan.net/article/2058424325511364609",
+              "label": "考生现场复盘",
+              "access": "preview",
+              "independence": "independent",
+              "note": "说明本人考试经过、四个论题主题；不能认证题面全文或官方评分。"
+            },
+            {
+              "url": "https://github.com/PeterGuy326/senior-software-architect-review/blob/master/past-papers/incoming-raw/2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4/%E8%AE%BA%E6%96%87.md",
+              "label": "PeterGuy326 论文整理",
+              "access": "public",
+              "independence": "derived",
+              "note": "自称主源为希赛并参考环球；非官方原卷或授权。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-h2",
+      "date": "2026-10-24",
+      "status": "held",
+      "batch": "第一批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202610/t20261016_34082960.html",
+      "format_note": "综合与案例连考240分钟（综合120–150分钟），论文单考120分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "标准位置为75个答题位；希赛三篇合计27组回忆题干、30个答题位，31–75未核准；博客园另编70条，不能原位对应。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5546782.html",
+              "label": "希赛综合1–10",
+              "access": "public",
+              "independence": "unknown",
+              "note": "同一来源的第1–10题回忆；参考答案主要指向视频，未核全文。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5546784.html",
+              "label": "希赛综合11–20",
+              "access": "public",
+              "independence": "unknown",
+              "note": "同一来源的第11–20题回忆；参考答案主要指向视频，未核全文。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5546786.html",
+              "label": "希赛综合21–30",
+              "access": "public",
+              "independence": "unknown",
+              "note": "同一来源的第21–30题回忆；参考答案主要指向视频，未核全文。"
+            },
+            {
+              "url": "https://www.cnblogs.com/coodream2009/articles/23476470",
+              "label": "博客园综合回忆",
+              "access": "public",
+              "independence": "derived",
+              "note": "按考点主题另行编70条回忆和要点，明确参考其他版本，多数选项缺少，不能与原位逐题对应。"
+            },
+            {
+              "url": "https://www.rkpass.cn/tk_paper/4_1116_xuanze.html",
+              "label": "RKPass 题库入口",
+              "access": "index",
+              "independence": "unknown",
+              "note": "标准与VIP入口，正文未核；不将普通入口标为付费。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 5,
+          "finding": "标准位置为5道案例大题（第1题必答，第2–5题四选二）；可见五种主题回忆与五题要点，图或小问不完整，两家独立性未证。",
+          "sources": [
+            {
+              "url": "https://m.hqwx.com/news/2026-10/17929106753026.html",
+              "label": "环球案例",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "五种主题的回忆，图或小问不完整；中文可读，权利未明。"
+            },
+            {
+              "url": "https://www.cnblogs.com/coodream2009/articles/23476805",
+              "label": "博客园案例",
+              "access": "public",
+              "independence": "unknown",
+              "note": "五题回忆和答题要点，图题不完整；与环球独立性未证。"
+            },
+            {
+              "url": "https://www.cnblogs.com/zhaotianff/p/23437417",
+              "label": "博客园考生现场记录",
+              "access": "public",
+              "independence": "independent",
+              "note": "考生在 2026 年 10 月 26 日记述案例一题必答、四选二和题图操作，可独立佐证规则。未列原题内容。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": 4,
+          "finding": "标准位置为 4 个论题（四选一）。希赛与环球 10 月 26 日后续复盘均列四个主题，环球资料初页只列三项。后续复盘补列 RAG，题面全文与授权仍待核。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5546252.html",
+              "label": "希赛论文",
+              "access": "public",
+              "independence": "unknown",
+              "note": "公开四个回忆题；权利状态未明。"
+            },
+            {
+              "url": "https://www.hqwx.com/ziliao/xtjgsjs/1466095.html",
+              "label": "环球论文资料",
+              "access": "index",
+              "independence": "unknown",
+              "note": "初版资料页只列三项。10 月 26 日后续复盘补列第四项。"
+            },
+            {
+              "url": "https://www.cnblogs.com/zhaotianff/p/23437417",
+              "label": "博客园考生现场记录",
+              "access": "public",
+              "independence": "independent",
+              "note": "考生记述四选一，并确认摘要与正文分别输入。可佐证作答规则，未列四道论文题名。"
+            },
+            {
+              "url": "https://www.hqwx.com/web_news/html/2026-10/17930043246723.html",
+              "label": "环球 10 月 26 日论文复盘",
+              "access": "public",
+              "independence": "derived",
+              "note": "同平台后续帖子列四个主题，补列检索增强生成（RAG）。文章称为网友回忆，权利状态未核。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syllabus": {
+    "title": "系统架构设计师考试大纲",
+    "version": "2022 年审定",
+    "reference_url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/091904-01.pdf",
+    "publisher_url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_09190401.html",
+    "note": "ISBN 9787302620037。清华大学出版社提供部分预览，仓库内 136 个节点为整理版。福建省软考办说明，考试结束后的试题、试卷、标准答案和评分标准不向社会公开。已核到的官方渠道出版物覆盖 2018–2022 年。所列 2023–2026 年材料为第三方回忆或线索，未核实可再发布的题面授权。"
+  }
+}

@@ -1,5 +1,5 @@
 """Versioned, original editorial content. No exam questions or syllabus text."""
-VERSION = "2026.11.20.1"
+VERSION = "2026.11.29.1"
 SOURCE_LABEL = "CazzExam 原创知识解释"
 QUALIFICATIONS = {
     "architect": "系统架构设计师",

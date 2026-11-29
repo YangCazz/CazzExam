@@ -1,6 +1,6 @@
 # CazzExam Next
 
-一个从问题出发、顺着概念关系学下去的软考备考工作台。**考试是可切换的阅读视角，不是每天要完成的任务。**
+一个从问题出发、顺着概念关系学下去的软考学习工作台。可以搜索和阅读架构主题，记笔记，再用原创练习检验理解。
 
 这是 `dev/cazzexam-next` 分支的运行说明。旧版仍在 [`master`](https://github.com/YangCazz/CazzExam/tree/master)；试卷来源与缺口独立维护在 [题源核验分支](https://github.com/YangCazz/CazzExam/tree/docs/question-bank-audit)。新版不会读取或迁移旧版学习数据库。
 
@@ -8,17 +8,18 @@
 
 | 能力 | 状态 |
 | --- | --- |
-| 探索首页、搜索、概念阅读、关联跳转 | 已实现首个流程。可试「拆分」「ACID」「一致性」 |
-| 五类高级资格视角、知识关系浏览 | 已提供示例入口；内容为 7 个原创概念、10 条关系，不是完整或官方考纲 |
-| 可选自由练习、论文与案例、个人笔记、收藏 | 后续里程碑，不在本次实现范围 |
-| 历年真题、考纲全量、考频趋势 | 不随本版分发；尚未核实的材料不参与计分 |
-| 正式部署、旧版迁移 | 未进行 |
+| 知识探索 | 搜索「拆分」「ACID」或「幂等」，阅读 7 个原创概念及 10 条有解释的关系 |
+| 资格视角 | 供选择的高级资格共 5 类，当前内容集中于架构设计，映射为编辑参考 |
+| 个人学习记录 | 最近阅读、收藏、可编辑和清空的笔记，以及 JSON 导出 |
+| 原创练习 | 12 道原创题，支持按概念练习、即时解析、跨会话错题回练及累计记录 |
 
-沿用浅底、现代蓝紫风，首页不放待办、打卡、倒计时或强制诊断。桌面和手机使用同一套页面，手机优先阅读，关联概念以可触控列表呈现。详见[设计基线](docs/cazzexam-next/product-architecture-ui.md)与[验收和路线图](docs/cazzexam-next/release-acceptance.md)。
+当前是本机单人版本。系统架构类主题可以走完一轮学习流程，历年真题、完整考纲、论文与案例、账号同步和旧版迁移仍在范围之外。
+
+桌面侧栏和移动端底栏提供相同入口，正文优先显示概念解释、实例和取舍。设计细节和范围见[产品设计](docs/cazzexam-next/product-architecture-ui.md)及[验收路线图](docs/cazzexam-next/release-acceptance.md)。
 
 ## 本地启动
 
-需要 Python 3.12、Node.js 22.12 或以上和 npm。切换到 `dev/cazzexam-next` 后，用两个终端分别启动。
+需要 Python 3.12、Node.js 22.12 或以上和 npm。切换到 `dev/cazzexam-next`。日常开发可各开一个终端运行 API 与 Web。
 
 **终端 1：API（端口 8010）**
 
@@ -42,18 +43,20 @@ npm run dev
 
 打开 `http://127.0.0.1:5174`。开发服务器会把 API 请求转给 8010。若页面提示读取失败，先检查第一个终端是否仍在运行，再点重试。
 
+**单进程运行**。在 `next/web` 执行 `npm ci` 和 `npm run build`，再启动或重启上面的 API 进程。构建产物和 API 共用 `http://127.0.0.1:8010`，日常使用只需保持该进程运行。
+
 ## 架构与数据
 
 ```text
-next/web/           Vue + TypeScript + Vite；探索、阅读、资格筛选与关系浏览
-next/api/           FastAPI；知识查询、资格和原始内容导入
+next/web/           Vue + TypeScript + Vite，负责阅读、学习记录、练习和错题回练
+next/api/           FastAPI，负责知识查询、练习判分及本机学习数据
 docs/cazzexam-next/ 产品、架构、跨端 UI 基线与验收
 frontend/           旧版前端，未迁移
 backend/            旧版后端，未迁移
 data/               旧版来源与导入流程，Next 不读取
 ```
 
-新版用版本化的原创内容种子启动独立的**内存 SQLite**，每次启动重建，提供只读查询；这一阶段没有账号、写入、跨设备同步或旧库迁移。概念与关联使用独立实体，同一概念可映射到不同资格。后续把用户数据、题源审核、内容许可和考纲版本分开建模，不让导航界面或搜索结果暗示尚未核实的考频。
+原创知识种子每次启动载入只读的内存 SQLite。个人记录独立保存在 `next/api/.local/study.sqlite3`。可以通过 `CAZZEXAM_STUDY_DB` 指定自己的文件位置，并在「学习记录」下载 JSON。笔记草稿和未完成的练习轮次存放在当前浏览器标签页，已保存的笔记和已提交的作答存放在 SQLite。
 
 ## 验证
 
@@ -65,9 +68,7 @@ npm run test:unit
 npm run build
 ```
 
-当前验收基线为提交 `c8ead3e`：5 项 API 测试、12 项 Vue 组件测试、TypeScript 类型检查和 Vite 生产构建通过；[GitHub Actions 的 Chromium 测试](https://github.com/YangCazz/CazzExam/actions/runs/45436656236)在该提交上执行 12 项、全部通过。覆盖三种视口、中文搜索、历史返回、加载时搜索焦点，以及切换学习视角时保留未提交的搜索词。模拟触摸和浏览器输入不等于真机验收；真机中文输入法、物理触摸和视觉还原仍未验收。未部署。
-
-本地复现：保持 API 运行、关闭手动启动的 Web 服务，然后在 `next/web` 执行 `npx playwright install chromium` 和 `npm test`。详见[验证记录](next/VERIFICATION.md)。
+在 `next/web` 执行 `npx playwright install chromium` 和 `npm test` 可跑浏览器流程。测试会启动自己的 API 与前端并使用内存学习库，避免写入本机的个人记录。已有兼容的 Chromium 可通过 `CHROMIUM_PATH` 指定。测试覆盖中文搜索与历史、笔记导出及保存失败、练习重试和错题回练。详见[验证记录](next/VERIFICATION.md)。
 
 ## 内容、版本与提交
 

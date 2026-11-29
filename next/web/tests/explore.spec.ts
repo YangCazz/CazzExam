@@ -22,9 +22,16 @@ for (const width of [1440, 390, 320]) {
   await page.setViewportSize({width,height:900})
   await page.goto('/')
   await expect(page.getByRole('heading', {name:'从一个问题开始',exact:true})).toBeVisible()
+  await expect(page.getByRole('link', {name:'展开阅读',exact:true})).toHaveAttribute('href', '#/concept/service-decomposition')
+  const illustrations = page.locator('.feature-art, .topic-art')
+  await expect(illustrations).toHaveCount(4)
+  await expect.poll(() => illustrations.evaluateAll(images => images.every(image => (image as HTMLImageElement).naturalWidth > 0))).toBe(true)
   await expect(unrelated).toBeVisible()
-  // Exercise the initial feature card and Chinese layout before filtering it away.
-  await expect(page.getByRole('link', {name:/展开阅读/})).toBeVisible()
+  const readingPath = page.locator('details.reading-path')
+  if (width < 864) await readingPath.locator('summary').click()
+  await expect(readingPath.getByRole('link', {name:'服务拆分',exact:true})).toBeVisible()
+  await expect(readingPath).toContainText('确定哪些业务约束必须同步成立。')
+  if (width < 864) await readingPath.locator('summary').click()
   await page.evaluate(() => document.fonts.ready.then(() => undefined))
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBeTruthy()
   await searchbox.fill('拆分')
@@ -45,7 +52,7 @@ for (const width of [1440, 390, 320]) {
  });
 }
 test('empty, unavailable qualifier and direct link',async ({page})=>{
- await page.goto('/#/'); await page.getByRole('textbox').fill('zzzzzz'); await page.getByRole('button',{name:'搜索',exact:false}).click();
+ await page.goto('/#/'); await page.getByRole('textbox').fill('zzzzzz'); await page.getByRole('button',{name:'搜索',exact:true}).click();
  await expect(page.getByText('还没有找到这个方向')).toBeVisible(); await page.getByRole('button',{name:'查看全部概念'}).click();
  await expect(page.locator('.concept-card')).toHaveCount(7); await page.locator('select').selectOption('network-planner');
  await expect(page.getByText('还没有找到这个方向')).toBeVisible();
@@ -135,6 +142,8 @@ test('a keyboard user can follow a relation and reach the destination heading', 
  await expect(page.getByRole('heading', {name:'服务拆分',level:1})).toBeFocused()
  const related = page.getByRole('link', {name:/事务一致性/})
  await page.keyboard.press('Tab')
+ await expect(page.getByRole('link', {name:'去练习此概念',exact:true})).toBeFocused()
+ await page.keyboard.press('Tab')
  await expect(related).toBeFocused()
  await page.keyboard.press('Enter')
  await expect(page).toHaveURL(/#\/concept\/transaction-consistency$/)
@@ -143,6 +152,27 @@ test('a keyboard user can follow a relation and reach the destination heading', 
 
 test.describe('390px touch context', () => {
  test.use({viewport:{width:390,height:900},isMobile:true,hasTouch:true})
+ test('both recent reads fit above the dock and reopen the selected concept', async ({page}) => {
+  await page.setViewportSize({width:390,height:844})
+  await page.route('**/api/v1/study', route => route.fulfill({json:{
+   entries: [
+    {slug:'transaction-consistency',title:'事务一致性',last_read_at:'2026-11-27T12:15:00Z'},
+    {slug:'service-decomposition',title:'服务拆分',last_read_at:'2026-11-28T06:38:00Z'},
+   ],
+   practice: {answered:0,correct:0}, review:[],
+  }}))
+  await page.goto('/')
+  const links = page.getByRole('region', {name:'接着读'}).getByRole('link')
+  await expect(links).toHaveCount(2)
+  await expect(links.first()).toHaveAccessibleName(/服务拆分 上次阅读/)
+  await expect(links.last()).toHaveAccessibleName(/事务一致性 上次阅读/)
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
+  const last = await links.last().boundingBox()
+  const dock = await page.getByRole('navigation', {name:'手机导航'}).boundingBox()
+  expect(last!.y + last!.height).toBeLessThan(dock!.y)
+  await links.last().tap()
+  await expect(page.getByRole('heading', {name:'事务一致性',level:1})).toBeVisible()
+ })
  test('tap follows a related concept', async ({page}) => {
   await page.goto('/#/concept/service-decomposition')
   await page.getByRole('link', {name:/事务一致性/}).tap()
@@ -187,6 +217,12 @@ test('empty filtered search can be widened without clearing keywords', async ({p
  await expect(page.getByRole('link',{name:/事务一致性/})).toBeVisible()
  await page.goBack()
  await expect(page.getByText('还没有找到这个方向')).toBeVisible()
+ await expect(page.locator('select')).toHaveValue('systems-analyst')
+
+ await page.getByRole('button', {name:'清除搜索词', exact:true}).click()
+ await expect(page).toHaveURL(/#\/\?qualification=systems-analyst$/)
+ await expect(page.getByRole('textbox')).toHaveValue('')
+ await expect(page.getByRole('textbox')).toBeFocused()
  await expect(page.locator('select')).toHaveValue('systems-analyst')
 })
 

@@ -1,5 +1,12 @@
 # CazzExam Next 验证记录
 
+## 2026-11-29 本机学习版本
+
+- 验证范围为 `dev/cazzexam-next` 工作区，基于 `0452192`。新增本机学习记录、JSON 导出、原创练习、错题回练及构建后单进程运行。首页展示搜索、概念索引和继续阅读入口。
+- Python 3.12 下运行 `python -m unittest -v`，API 9 项通过，覆盖 SQLite 重启持久化、作答幂等和答对后移出错题清单。Web 12 项组件测试、TypeScript 检查和 Vite 生产构建通过。
+- Edge Chromium 跑过 15 项 Playwright 浏览器测试，覆盖 1440、390、320 像素视口、搜索与浏览历史、笔记保存失败后恢复、导出及错题回练。浏览器套件使用独立的内存学习库。
+- 在 8010 端口通过构建产物打开首页、练习和学习记录，并验证同源 API。当前验收范围为本机和浏览器模拟视口。真机中文输入、真实触屏和公开部署尚未验证。
+
 ## 2026-11-28：补记最新搜索回归验收
 
 - 代码基线：`c8ead3ecebcb49faf7ec01a6517ffab42415c4fa`。11 月 24 日的 [GitHub Actions](https://github.com/YangCazz/CazzExam/actions/runs/45436656236) 在该提交上执行 Chromium 测试 **12 项，全部通过（7.4 秒）**。

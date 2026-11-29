@@ -34,26 +34,5 @@ jobs:
           npx --no-install playwright install --with-deps chromium
           sudo apt-get install -y --no-install-recommends fonts-noto-cjk
       - name: Run the browser suite against the local API
-        shell: bash
-        run: |
-          api_log="$RUNNER_TEMP/cazzexam-api.log"
-          python -m uvicorn app:app --app-dir next/api --host 127.0.0.1 --port 8010 >"$api_log" 2>&1 &
-          api_pid=$!
-          cleanup() {
-            local status=$?
-            kill "$api_pid" 2>/dev/null || true
-            if (( status != 0 )); then
-              cat "$api_log"
-            fi
-          }
-          trap cleanup EXIT
-          for attempt in {1..25}; do
-            if curl --fail --silent --max-time 2 http://127.0.0.1:8010/api/v1/concepts >/dev/null; then
-              break
-            fi
-            kill -0 "$api_pid"
-            sleep 1
-          done
-          curl --fail --silent --show-error --max-time 2 http://127.0.0.1:8010/api/v1/concepts >/dev/null
-          cd next/web
-          npm test -- --reporter=line
+        working-directory: next/web
+        run: npm test -- --reporter=line

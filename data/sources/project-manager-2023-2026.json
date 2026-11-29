@@ -1,0 +1,859 @@
+{
+  "sessions": [
+    {
+      "id": "2023-h1",
+      "status": "held",
+      "date": "2023-05-27",
+      "batch": null,
+      "schedule_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3476/site/attach/0/71af4c99a7a54f09ac3bb0b2363fd200.pdf",
+      "format_note": "纸笔考试，综合 150 分钟、案例 90 分钟、论文 120 分钟，分时段作答。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "本机有题面与参考解析两个文件。回忆资料的题数、题序及答案以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h1-choice-prompt",
+              "label": "综合知识 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h1-choice-reference",
+              "label": "综合知识 · 有答案版"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "本机有案例整理 PDF，可对照其小问和图表写草稿。题面及解析为第三方整理。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h1-case-prompt",
+              "label": "案例分析 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h1-case-reference",
+              "label": "案例分析 · 含解析"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "本机有论文题目整理 PDF。请按该批实际写作要求作答，题数以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h1-essay-prompt",
+              "label": "论文写作试题"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2023-h2-b1",
+      "status": "held",
+      "date": "2023-10-28",
+      "batch": "第1批",
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/kszl/ksjh/jqbm2/202309/t20230919_3262057.html",
+      "format_note": "本考期采用机考。综合知识 150 分钟，下午案例与论文连考 210 分钟。具体批次按考区及准考证，以当批日期所对应资料为准。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "本机有题面与参考解析两个文件。回忆资料的题数、题序及答案以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b1-choice-prompt",
+              "label": "综合知识 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h2-b1-choice-reference",
+              "label": "综合知识 · 有答案版"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "本机有案例整理 PDF，可对照其小问和图表写草稿。题面及解析为第三方整理。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b1-case-reference",
+              "label": "案例分析 · 含解析"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "本机有论文题目整理 PDF。请按该批实际写作要求作答，题数以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/1512604tus2tmzku.html",
+              "label": "信管网四批论文回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "按四个批次整理回忆和写作建议，题目及参考归属须以来源说明为准。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b1-essay-prompt",
+              "label": "论文写作试题"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2023-h2-b2",
+      "status": "held",
+      "date": "2023-10-29",
+      "batch": "第2批",
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/kszl/ksjh/jqbm2/202309/t20230919_3262057.html",
+      "format_note": "本考期采用机考。综合知识 150 分钟，下午案例与论文连考 210 分钟。具体批次按考区及准考证，以当批日期所对应资料为准。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "本机有题面与参考解析两个文件。回忆资料的题数、题序及答案以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b2-choice-prompt",
+              "label": "综合知识 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h2-b2-choice-reference",
+              "label": "综合知识 · 有答案版"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "本机有案例整理 PDF，可对照其小问和图表写草稿。题面及解析为第三方整理。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b2-case-reference",
+              "label": "案例分析 · 含解析"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "本机有论文题目整理 PDF。请按该批实际写作要求作答，题数以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/1512604tus2tmzku.html",
+              "label": "信管网四批论文回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "按四个批次整理回忆和写作建议，题目及参考归属须以来源说明为准。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b2-essay-prompt",
+              "label": "论文写作试题"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2023-h2-b3",
+      "status": "held",
+      "date": "2023-11-04",
+      "batch": "第3批",
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/kszl/ksjh/jqbm2/202309/t20230919_3262057.html",
+      "format_note": "本考期采用机考。综合知识 150 分钟，下午案例与论文连考 210 分钟。具体批次按考区及准考证，以当批日期所对应资料为准。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "本机有题面与参考解析两个文件。回忆资料的题数、题序及答案以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b3-choice-prompt",
+              "label": "综合知识 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h2-b3-choice-reference",
+              "label": "综合知识 · 有答案版"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "本机有案例整理 PDF，可对照其小问和图表写草稿。题面及解析为第三方整理。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b3-case-reference",
+              "label": "案例分析 · 含解析"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "本机有论文题目整理 PDF。请按该批实际写作要求作答，题数以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/1512604tus2tmzku.html",
+              "label": "信管网四批论文回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "按四个批次整理回忆和写作建议，题目及参考归属须以来源说明为准。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b3-essay-prompt",
+              "label": "论文写作试题"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2023-h2-b4",
+      "status": "held",
+      "date": "2023-11-05",
+      "batch": "第4批",
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/kszl/ksjh/jqbm2/202309/t20230919_3262057.html",
+      "format_note": "本考期采用机考。综合知识 150 分钟，下午案例与论文连考 210 分钟。具体批次按考区及准考证，以当批日期所对应资料为准。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "本机有题面与参考解析两个文件。回忆资料的题数、题序及答案以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b4-choice-prompt",
+              "label": "综合知识 · 无答案版"
+            },
+            {
+              "id": "pm-2023-h2-b4-choice-reference",
+              "label": "综合知识 · 有答案版"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "本机有案例整理 PDF，可对照其小问和图表写草稿。题面及解析为第三方整理。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/15125375ejrwje0q.html",
+              "label": "信管网四批回忆目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "按四次考试日期索引三科考后资料，页面展示各批次参考。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b4-case-reference",
+              "label": "案例分析 · 含解析"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "本机有论文题目整理 PDF。请按该批实际写作要求作答，题数以文件为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/1512604tus2tmzku.html",
+              "label": "信管网四批论文回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "按四个批次整理回忆和写作建议，题目及参考归属须以来源说明为准。"
+            }
+          ],
+          "materials": [
+            {
+              "id": "pm-2023-h2-b4-essay-prompt",
+              "label": "论文写作试题"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2024-h1-b1",
+      "status": "held",
+      "date": "2024-05-25",
+      "batch": "第1批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202405/t20240517_33305280.html",
+      "format_note": "按湖南考区批次安排，上午综合与案例连考 240 分钟，下午论文 120 分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/exam/1_1.html",
+              "label": "信管网历年题库目录",
+              "access": "index",
+              "independence": "unknown",
+              "note": "可按考试科目与批次查找在线回忆题。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2024-h1-b2",
+      "status": "held",
+      "date": "2024-05-26",
+      "batch": "第2批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202405/t20240517_33305280.html",
+      "format_note": "按湖南考区批次安排，上午综合与案例连考 240 分钟，下午论文 120 分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/159722mrnzdpnnts.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "整理 5 月 26 日第二批考点及案例方向。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/159722mrnzdpnnts.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "整理 5 月 26 日第二批考点及案例方向。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/159722mrnzdpnnts.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "整理 5 月 26 日第二批考点及案例方向。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2024-h2",
+      "status": "not_held",
+      "date": null,
+      "batch": null,
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2024zc/202404/P020240401613271580253.pdf",
+      "format_note": "官方日程只安排该资格在当年上半年开考。",
+      "papers": []
+    },
+    {
+      "id": "2025-h1-b1",
+      "status": "held",
+      "date": "2025-05-24",
+      "batch": "第1批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjbkxz/202505/t20250516_33673698.html",
+      "format_note": "按湖南考区批次安排，上午综合与案例连考 240 分钟，下午论文 120 分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/1731730ewmi8m8vl.html",
+              "label": "信管网第一批综合回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "包含回忆题目和机构参考答案。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/173174jcf57o3cao.html",
+              "label": "信管网第一批案例回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "含案例、小问及第三方参考解析，部分题表以图片刊载。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm1/173175laz9vvyq9p.html",
+              "label": "信管网第一批论文回顾",
+              "access": "public",
+              "independence": "unknown",
+              "note": "来源标明为考生回忆，并附写作建议。"
+            },
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-h1-b2",
+      "status": "held",
+      "date": "2025-05-25",
+      "batch": "第2批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjbkxz/202505/t20250516_33673698.html",
+      "format_note": "按湖南考区批次安排，上午综合与案例连考 240 分钟，下午论文 120 分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://www.educity.cn/rk/5385550.html",
+              "label": "希赛两批回忆汇总",
+              "access": "index",
+              "independence": "unknown",
+              "note": "链接分别对应该年 5 月 24、25 日两批，材料为考生回忆。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2025-h2",
+      "status": "not_held",
+      "date": null,
+      "batch": null,
+      "schedule_url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202508/t20250827_4185153.html",
+      "format_note": "官方日程只安排该资格在当年上半年开考。",
+      "papers": []
+    },
+    {
+      "id": "2026-h1-b1",
+      "status": "held",
+      "date": "2026-05-23",
+      "batch": "第1批",
+      "schedule_url": "https://rsj.beijing.gov.cn/ywsite/bjpta/zcwj/2026zc/202603/P020260313494078895513.pdf",
+      "format_note": "机考，上午综合与案例连考 240 分钟，下午论文 120 分钟。第一批日期参考考后材料和北京两日排期。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://m.hqwx.com/rkgjzc-kaoshi/news/17796024559119.html",
+              "label": "环球第一批三科考后总结",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "5 月 23 日第一批总结，包含三科内容提要。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.hqwx.com/rkgjzc-kaoshi/news/17795226354398.html",
+              "label": "环球第一批案例回忆",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "提供部分案例内容和材料入口。"
+            },
+            {
+              "url": "https://m.hqwx.com/rkgjzc-kaoshi/news/17796024559119.html",
+              "label": "环球第一批三科考后总结",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "5 月 23 日第一批总结，包含三科内容提要。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://m.hqwx.com/rkgjzc-kaoshi/news/17796024559119.html",
+              "label": "环球第一批三科考后总结",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "5 月 23 日第一批总结，包含三科内容提要。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-h1-b2",
+      "status": "held",
+      "date": "2026-05-24",
+      "batch": "第2批",
+      "schedule_url": "https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202605/t20260515_33978082.html",
+      "format_note": "按湖南考区批次安排，上午综合与案例连考 240 分钟，下午论文 120 分钟。",
+      "papers": [
+        {
+          "subject": "choice",
+          "expected": 75,
+          "finding": "当前这一批按来源索引查阅资料。综合知识按 75 个答题位组织。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm2/1935654ar775ugys.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "按三科归纳 2026 年第二批题型和考点，题量及答案待核。"
+            }
+          ]
+        },
+        {
+          "subject": "case",
+          "expected": 3,
+          "finding": "当前这一批按来源索引查阅。案例整理可能缺题图或具体小问。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm2/1935654ar775ugys.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "按三科归纳 2026 年第二批题型和考点，题量及答案待核。"
+            }
+          ]
+        },
+        {
+          "subject": "essay",
+          "expected": null,
+          "finding": "当前这一批按来源索引查阅。题数和写作要求以可复核的当批题面为准。",
+          "sources": [
+            {
+              "url": "https://www.cnitpm.com/pm2/1935654ar775ugys.html",
+              "label": "信管网第二批考情",
+              "access": "preview",
+              "independence": "unknown",
+              "note": "按三科归纳 2026 年第二批题型和考点，题量及答案待核。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-h2",
+      "status": "not_held",
+      "date": null,
+      "batch": null,
+      "schedule_url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202603/t20260325_4566179.html",
+      "format_note": "官方日程只安排该资格在当年上半年开考。",
+      "papers": []
+    }
+  ],
+  "syllabus": {
+    "title": "信息系统项目管理师考试大纲",
+    "version": "2022 年审定",
+    "reference_url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/099829-01.pdf",
+    "publisher_url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_09982901.html",
+    "note": "ISBN 9787302624363。站内知识点是按照考试范围整理的复习目录。2023 年本机 PDF 为用户所提供的备考资料，只打开原文件，保留原署名和标识。"
+  },
+  "materials": [
+    {
+      "id": "pm-2023-h1-choice-prompt",
+      "label": "综合知识 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年上半年考试试题【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h1-choice-reference",
+      "label": "综合知识 · 有答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年上半年考试试题【有答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h1-case-prompt",
+      "label": "案例分析 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年上半年案例分析【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h1-case-reference",
+      "label": "案例分析 · 含解析",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年上半年案例分析.pdf"
+    },
+    {
+      "id": "pm-2023-h1-essay-prompt",
+      "label": "论文写作试题",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月论文写作真题/2023年上半年论文写作试题.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b1-choice-prompt",
+      "label": "综合知识 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第1批）【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b1-choice-reference",
+      "label": "综合知识 · 有答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第1批）【有答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b1-case-reference",
+      "label": "案例分析 · 含解析",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年下半年案例分析（第1批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b1-essay-prompt",
+      "label": "论文写作试题",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月论文写作真题/2023年下半年论文写作试题（第1批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b2-choice-prompt",
+      "label": "综合知识 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第2批）【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b2-choice-reference",
+      "label": "综合知识 · 有答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第2批）【有答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b2-case-reference",
+      "label": "案例分析 · 含解析",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年下半年案例分析（第2批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b2-essay-prompt",
+      "label": "论文写作试题",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月论文写作真题/2023年下半年论文写作试题（第2批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b3-choice-prompt",
+      "label": "综合知识 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第3批）【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b3-choice-reference",
+      "label": "综合知识 · 有答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第3批）【有答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b3-case-reference",
+      "label": "案例分析 · 含解析",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年下半年案例分析（第3批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b3-essay-prompt",
+      "label": "论文写作试题",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月论文写作真题/2023年下半年论文写作试题（第3批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b4-choice-prompt",
+      "label": "综合知识 · 无答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第4批）【无答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b4-choice-reference",
+      "label": "综合知识 · 有答案版",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月选择题真题/2023年下半年考试试题（第4批）【有答案版】.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b4-case-reference",
+      "label": "案例分析 · 含解析",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月案例分析真题/2023年下半年案例分析（第4批）.pdf"
+    },
+    {
+      "id": "pm-2023-h2-b4-essay-prompt",
+      "label": "论文写作试题",
+      "path": "02. 历年真题及解析（2005年-2025上半年）/23年11月回忆版/2023年5月+11月论文写作真题/2023年下半年论文写作试题（第4批）.pdf"
+    }
+  ]
+}
