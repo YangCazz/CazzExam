@@ -1,6 +1,6 @@
 # CazzExam 题库核验检查点
 
-更新：2026-12-01。本文只记录来源定位、核验状态和入库规则，不转载题面、解析或图片，不代表官方真题已收齐。
+更新：2026-12-08。本文只记录来源定位、核验状态和入库规则，不转载题面、解析或图片，不代表官方真题已收齐。
 
 ## 当前基线
 
@@ -18,11 +18,19 @@
 | 系规 2026 下 | [湖南考务](https://gxt.hunan.gov.cn/gxt/rkb/jsjtzgg/202610/t20261016_34082960.html)；[信管综合](https://www.cnitpm.com/pm2/19234960efq5wp12.html)、[案例](https://www.cnitpm.com/pm2/1923509f4d5je6o1.html)、[论文](https://www.educity.cn/rk/5545947.html) | 信管连续编号 1–71，16 道缺部分或全部选项；希赛综合 30 组不能直接补回，招聘与能耗案例版本不可拼接。 |
 | 软考达人 | [题库入口](https://ruankaodaren.com/exam/#/)；[2015 下架构案例节选](https://ruankaodaren.com/info/5f6279efbb5c11efba330c42a13201a6.html)、[2017 下架构论文样本](https://ruankaodaren.com/info/5f8dc709bb5c11efba330c42a13201a6.html) | 可做逐题核对；整卷和解析入口实测需要登录，未确认批量导出或再分发授权。 |
 
-## 2016–2020 出版样章复核（2026-12-01）
+## 2016–2020 出版样章复核（2026-12-08）
 
-- [清华大学出版社目录](https://www.tup.tsinghua.edu.cn/bookscenter/book_09377701.html) 可确认各考期和科目，不能代替题面核验。[同一个 13 页样章链接](https://www.tup.tsinghua.edu.cn/upload/books/yz/093777-01.pdf) 此前被同时用于标注 2016 下综合、2020 下案例；无法从当前可核页面确认这两条对应关系。历史观察保留，两条均改为「来源待复核」，不计已核正文。恢复覆盖前须分别记录可读取的文件版本、PDF 页码与书页。
-- 可继续对照的公开第三方入口：[2016 下综合索引](https://www.educity.cn/rk/1781032.html)、[2017 下综合 PDF](https://www.educity.cn/rk/zt/201711fenshu/zhentipdf/jiagou1.pdf)、[2020 下案例索引](https://www.educity.cn/rk/2110022.html)。2017 下可定位出版社第 4 章与第三方 PDF，但未确认 PDF 所有图表、题位或答案齐备；可见文字在第 51 至 53 题之间有跳号，须看页面才能确定是提取遗漏还是原文件缺件。未核对独立来源，也未确认可再分发。三个入口仅用于定位和后续交叉核对，不进计分题库。
-- [深圳考务公告](https://hrss.sz.gov.cn/szksy/zwgk/cjxx/content/post_13087157.html) 确认 2026 下成绩 11 月 26 日发布；[福建转发的全国合格标准](https://gxt.fj.gov.cn/zwgk/ztjj/fjrkzl/xxfb/ksxx/202611/t20261126_7255257.htm) 为各科 45 分，单独划线地区另行公告。两条仅是 2026 下考试规则来源，不是题面、答案或 2027 年规则。
+[清华大学出版社目录](https://www.tup.tsinghua.edu.cn/bookscenter/bookcatalog?id=09377701)与[公开样章](https://www.tup.com.cn/upload/books/yz/093777-01.pdf)对应同一书目（ISBN 9787302589631，2021 年 12 月第 1 版第 1 次印刷）。逐页核查确认，13 页 PDF 确实将两个不同考期的片段收在同一文件里。PDF 页码从 1 开始，和印刷书页不是同一套编号。
+
+| 考期与科目 | 页码定位 | 已确认及缺口 |
+| --- | --- | --- |
+| 2016 下综合知识 | [PDF 第 4–9 页](https://www.tup.com.cn/upload/books/yz/093777-01.pdf#page=4)，书页 1–6，第 1 章 | 第 1–15 题的题面、选项、所需图及出版社参考答案可见。第 16–17 题题面和选项可见，参考答案不在样章；第 18 题起未见。 |
+| 2020 下案例分析 | [PDF 第 10–13 页](https://www.tup.com.cn/upload/books/yz/093777-01.pdf#page=10)，书页 203–206，第 14 章 | 第 1 题两问、表格、图和出版社参考答案可见。第 2 题的图与三问题面可见、解析截断且无参考答案；第 3–5 题未见。 |
+| 2017 下综合知识 | [清华社目录](https://www.tup.tsinghua.edu.cn/bookscenter/bookcatalog?id=09377701)第 4 章，书页 46–70；[电子工业出版社目录](https://phei.com.cn/module/goods/wssd_content.jsp?bookid=53999)对应书页 208–229（ISBN 9787121357527） | 不在本样章。第三方版本题序有冲突，[希赛 PDF](https://www.educity.cn/rk/zt/201711fenshu/zhentipdf/jiagou1.pdf)第 51 至 53 题之间缺第 52 题位。两家出版社目录可定位，未核到对应正文，不能据第三方版本回填正式题号。 |
+
+样章文件 SHA-256：`9bd16c189392309f306c6c9ecea9a328d82b5f61fa2416984286f8b040ae4473`。前两项由「来源待复核」改为「样章正文已核」，可在出版社原页自练；未证整卷覆盖、官方原卷题序或再分发授权，计分题新增 **0**。
+
+[深圳考务公告](https://hrss.sz.gov.cn/szksy/zwgk/cjxx/content/post_13087157.html)确认 2026 下成绩 11 月 26 日发布；[福建转发的全国合格标准](https://gxt.fj.gov.cn/zwgk/ztjj/fjrkzl/xxfb/ksxx/202611/t20261126_7255257.htm)为各科 45 分，单独划线地区另行公告。两条仅是 2026 下考试规则来源，不是题面、答案或 2027 年规则。
 
 ## 录入和计分约定
 
