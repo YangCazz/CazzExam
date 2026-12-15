@@ -1,6 +1,6 @@
 # CazzExam 题库核验检查点
 
-更新：2026-12-08。本文只记录来源定位、核验状态和入库规则，不转载题面、解析或图片，不代表官方真题已收齐。
+更新：2026-12-15。本文只记录来源定位、核验状态和入库规则，不转载题面、解析或图片，不代表官方真题已收齐。
 
 ## 当前基线
 
@@ -26,11 +26,21 @@
 | --- | --- | --- |
 | 2016 下综合知识 | [PDF 第 4–9 页](https://www.tup.com.cn/upload/books/yz/093777-01.pdf#page=4)，书页 1–6，第 1 章 | 第 1–15 题的题面、选项、所需图及出版社参考答案可见。第 16–17 题题面和选项可见，参考答案不在样章；第 18 题起未见。 |
 | 2020 下案例分析 | [PDF 第 10–13 页](https://www.tup.com.cn/upload/books/yz/093777-01.pdf#page=10)，书页 203–206，第 14 章 | 第 1 题两问、表格、图和出版社参考答案可见。第 2 题的图与三问题面可见、解析截断且无参考答案；第 3–5 题未见。 |
-| 2017 下综合知识 | [清华社目录](https://www.tup.tsinghua.edu.cn/bookscenter/bookcatalog?id=09377701)第 4 章，书页 46–70；[电子工业出版社目录](https://phei.com.cn/module/goods/wssd_content.jsp?bookid=53999)对应书页 208–229（ISBN 9787121357527） | 不在本样章。第三方版本题序有冲突，[希赛 PDF](https://www.educity.cn/rk/zt/201711fenshu/zhentipdf/jiagou1.pdf)第 51 至 53 题之间缺第 52 题位。两家出版社目录可定位，未核到对应正文，不能据第三方版本回填正式题号。 |
+| 2017 下综合知识 | [清华社目录](https://www.tup.tsinghua.edu.cn/bookscenter/bookcatalog?id=09377701)第 4 章，书页 46–70；[电子工业出版社目录](https://phei.com.cn/module/goods/wssd_content.jsp?bookid=53999)对应书页 208–229（ISBN 9787121357527） | 不在本样章。已补到 [RKPass 第 52 题](https://www.rkpass.cn/tk_timu/4_538_52_xuanze.html) 的来源编号线索，见下方对照；仍未核到出版章正文，不回填正式题号或标准答案。 |
 
 样章文件 SHA-256：`9bd16c189392309f306c6c9ecea9a328d82b5f61fa2416984286f8b040ae4473`。前两项由「来源待复核」改为「样章正文已核」，可在出版社原页自练；未证整卷覆盖、官方原卷题序或再分发授权，计分题新增 **0**。
 
 [深圳考务公告](https://hrss.sz.gov.cn/szksy/zwgk/cjxx/content/post_13087157.html)确认 2026 下成绩 11 月 26 日发布；[福建转发的全国合格标准](https://gxt.fj.gov.cn/zwgk/ztjj/fjrkzl/xxfb/ksxx/202611/t20261126_7255257.htm)为各科 45 分，单独划线地区另行公告。两条仅是 2026 下考试规则来源，不是题面、答案或 2027 年规则。
+
+## 2017 下综合知识：第 52 题候选来源对照
+
+| 场景短标 | RKPass（卷 538） | 希赛 PDF 第 8 页 | 搜狐页内号 | Qicoder 页内号 |
+| --- | --- | --- | --- | --- |
+| VIP 规则 | [51](https://www.rkpass.cn/tk_timu/4_538_51_xuanze.html) | 51；配着新闻推送项的选项组 | 62 | 35 |
+| 新闻推送 | [52](https://www.rkpass.cn/tk_timu/4_538_52_xuanze.html) | 缺独立题位 | 63 | 36 |
+| C2 连接 | [53](https://www.rkpass.cn/tk_timu/4_538_53_xuanze.html) | 53 | 64 | 37 |
+
+逐项对照了 [希赛 PDF](https://www.educity.cn/rk/zt/201711fenshu/zhentipdf/jiagou1.pdf#page=8)、[搜狐转载](https://www.sohu.com/a/204661187_216652)和 [Qicoder](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E7%9C%9F%E9%A2%98.html)。RKPass 的 VIP、新闻推送和 C2 三项与搜狐及 Qicoder 各自对应选项组相符。搜狐的页内第 52 项不是新闻推送；后段六个交易场景作答位置在搜狐为 65–70、在希赛 PDF 为 58–63。以上只是局部对照，不能用一个偏移量修整全卷。站点可能同源；RKPass 的答案入口未公开，站方知识标签未采。未核原卷编号、标准答案及复用许可，不扩大覆盖、不入计分库。
 
 ## 录入和计分约定
 
